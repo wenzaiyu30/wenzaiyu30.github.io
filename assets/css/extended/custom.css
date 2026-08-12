@@ -1,0 +1,145 @@
+/* ============================================================
+   个人学术网站 — 深蓝/太空黑/白配色
+   覆盖 PaperMod 默认 dark 主题变量
+   呼应航空航天主题:深邃、冷静、专业
+   ============================================================ */
+
+/* ---- Light Mode(浅色) ---- */
+:root {
+  --theme: #F4F6FA;
+  --entry: #FFFFFF;
+  --primary: #1A1D28;
+  --secondary: #4A5568;
+  --tertiary: #CBD5E0;
+  --content: #2D3748;
+  --code-block-bg: #0D1B2A;
+  --code-bg: #EDF2F7;
+  --border: #E2E8F0;
+}
+
+/* ---- Dark Mode(深色 · 太空黑 + 深蓝) ---- */
+:root[data-theme="dark"] {
+  --theme: #0B0F19;              /* 太空黑背景 */
+  --entry: #101A2E;              /* 深蓝卡片 */
+  --primary: #E8ECF2;            /* 主文字 · 偏白 */
+  --secondary: #8899AA;          /* 次要文字 · 蓝灰 */
+  --tertiary: #1E2D45;           /* 辅助区块 */
+  --content: #C8D2DE;            /* 正文文字 */
+  --code-block-bg: #0A1628;      /* 代码块背景 · 更深蓝 */
+  --code-bg: #111E36;            /* 行内代码背景 */
+  --border: #1A2A40;             /* 边框 · 深蓝 */
+  color-scheme: dark;
+}
+
+/* ---- 链接强调色 ---- */
+a, a:link {
+  color: #5B9BD5;                /* 适中蓝色 */
+}
+a:visited {
+  color: #7B8FCC;
+}
+a:hover {
+  color: #70B8FF;                /* 悬停亮蓝 */
+}
+
+/* ---- 代码块微调 ---- */
+.post-content pre {
+  border: 1px solid var(--border);
+}
+
+/* ---- 首页 Profile 区域 ---- */
+.profile {
+  text-align: center;
+}
+
+.profile img {
+  border: 3px solid #2A4070;
+}
+
+/* ---- 按钮样式(首页快速入口) ---- */
+.buttons a {
+  background: #152545 !important;
+  border: 1px solid #2A4070 !important;
+  color: #C8D2DE !important;
+  transition: all 0.2s ease;
+}
+.buttons a:hover {
+  background: #1E3860 !important;
+  border-color: #4DA6FF !important;
+  color: #FFFFFF !important;
+}
+
+/* ---- 响应式:移动端 375px 下导航不溢出 ---- */
+@media screen and (max-width: 460px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 0 8px;
+  }
+  .post-entry {
+    padding: 12px;
+  }
+  .main {
+    padding: 0 12px;
+  }
+}
+
+/* ============================================================
+   导航与按钮放大 + 水平排列
+   ============================================================ */
+
+/* ---- 顶部导航栏整体加高 ---- */
+.nav {
+  min-height: 64px;
+  padding: 8px 0;
+}
+
+/* ---- Logo/标题放大 ---- */
+.logo a {
+  font-size: 1.35rem !important;
+  font-weight: 700;
+}
+
+/* ---- 菜单文字放大 ---- */
+#menu a, #menu span {
+  font-size: 1.1rem !important;
+  padding: 8px 14px !important;
+  font-weight: 500;
+}
+
+/* ---- 首页 Profile 区域间距 ---- */
+.profile {
+  padding: 20px 0;
+}
+
+/* ---- 首页按钮：水平排列 + 放大 ---- */
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.buttons a {
+  display: inline-block;
+  padding: 14px 28px !important;
+  font-size: 1.15rem !important;
+  font-weight: 600 !important;
+  border-radius: 8px !important;
+  min-width: 120px;
+  text-align: center;
+}
+
+/* ---- 移动端按钮适配 ---- */
+@media screen and (max-width: 460px) {
+  .buttons a {
+    padding: 12px 18px !important;
+    font-size: 1.0rem !important;
+    min-width: 100px;
+  }
+  #menu a, #menu span {
+    font-size: 0.95rem !important;
+    padding: 6px 8px !important;
+  }
+}

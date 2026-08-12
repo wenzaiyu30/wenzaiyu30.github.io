@@ -1,0 +1,147 @@
+# ============================================================
+# 个人学术网站 — Hugo + PaperMod 配置
+# 配色: 深蓝 / 太空黑 / 白(通过 custom.css 覆盖)
+# 语言: 中文为主,界面中英混排(不使用 Hugo 多语言模式)
+# ============================================================
+
+# ---- 部署后请改为你的实际地址 ----
+baseURL = "https://wenzaiyu30.github.io/"
+title = "文载鱼 · 航空航天与力学"
+copyright = "© 文载鱼 · 本站只展示公开学术内容"
+
+# ---- 核心设置 ----
+theme = "PaperMod"
+enableRobotsTXT = true
+enableEmoji = true
+enableInlineShortcodes = true
+pygmentsUseClasses = true
+hasCJKLanguage = true                        # 中文摘要自动截断
+
+# 主页内容分区
+mainsections = ["posts", "projects"]
+
+# 分类与标签
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  series = "series"
+
+# 分页
+[pagination]
+  pagerSize = 6
+  disableAliases = false
+
+# 压缩
+[minify]
+  disableXML = true
+
+# ---- 输出格式 ----
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+# ---- 全局参数 (PaperMod) ----
+[params]
+  env = "production"
+  description = "高三学生 · 即将进入985高校 · 航空宇航科学与技术 / 力学方向 · 个人学术主页与学习笔记"
+  author = "文载鱼"
+  keywords = ["航空航天", "力学", "数学", "物理", "博客", "学习笔记", "个人主页"]
+
+  # 主题外观
+  defaultTheme = "dark"                       # 默认深色(太空黑),用户可切换
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false                    # 个人站不需要分享按钮
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowRssButtonInSectionTermList = true
+  ShowAllPagesInArchive = true
+  ShowPageNums = true
+  ShowToc = true
+  TocOpen = true
+
+  # 搜索
+  ShowSearch = true
+
+  # 代码高亮
+  [params.assets]
+    disableHLJS = true                        # 使用 Hugo Chroma,不用 highlight.js
+
+  # ---- 首页 ProfileMode ----
+  [params.profileMode]
+    enabled = true
+    title = "文载鱼"
+    subtitle = """
+    航空航天与力学方向 · 即将进入985高校
+    Aerospace & Mechanics · Incoming Freshman at a Top University
+    """
+    # 等你有头像后替换: imageUrl = "/images/avatar.webp"
+    # imageTitle = "文载鱼"
+
+    [[params.profileMode.buttons]]
+      name = "📝 博客"
+      url = "/posts/"
+
+    [[params.profileMode.buttons]]
+      name = "🚀 项目"
+      url = "/projects/"
+
+    [[params.profileMode.buttons]]
+      name = "👤 关于我"
+      url = "/about/"
+
+    [[params.profileMode.buttons]]
+      name = "📬 联系"
+      url = "/contact/"
+
+  # ---- 社交图标(页脚) ----
+  [[params.socialIcons]]
+    name = "github"
+    title = "GitHub"
+    url = "https://github.com/wenzaiyu30"
+
+  [[params.socialIcons]]
+    name = "email"
+    title = "Email"
+    url = "mailto:3945199812@qq.com"
+
+  # ---- 网站图标 ----
+  [params.label]
+    text = "🚀 文载鱼"
+    # iconSVG 可自定义
+
+# ---- 导航菜单 ----
+[menu]
+  [[menu.main]]
+    name = "🏠 首页"
+    url = "/"
+    weight = 1
+
+  [[menu.main]]
+    name = "👤 关于我"
+    url = "/about/"
+    weight = 2
+
+  [[menu.main]]
+    name = "📝 博客"
+    url = "/posts/"
+    weight = 3
+
+  [[menu.main]]
+    name = "🚀 项目"
+    url = "/projects/"
+    weight = 4
+
+  [[menu.main]]
+    name = "📬 联系"
+    url = "/contact/"
+    weight = 5
+
+# ---- Markdown 渲染 ----
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true                           # 允许内联 HTML
+  [markup.highlight]
+    noClasses = false
+    style = "dracula"                         # 代码高亮主题(暗色)
