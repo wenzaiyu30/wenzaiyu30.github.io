@@ -128,20 +128,31 @@ mainsections = ["posts", "projects"]
     weight = 3
 
   [[menu.main]]
+    name = "🗂 归档"
+    url = "/archives/"
+    weight = 4
+
+  [[menu.main]]
     name = "🚀 项目"
     url = "/projects/"
-    weight = 4
+    weight = 5
 
   [[menu.main]]
     name = "📬 联系"
     url = "/contact/"
-    weight = 5
+    weight = 6
 
 # ---- Markdown 渲染 ----
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
       unsafe = true                           # 允许内联 HTML
+    # LaTeX 数学公式: $...$ 行内 / $$...$$ 块级, 交给 KaTeX 渲染
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['\[', '\]'], ['$$', '$$']]
+        inline = [['\(', '\)'], ['$', '$']]
   [markup.highlight]
     noClasses = false
     style = "dracula"                         # 代码高亮主题(暗色)

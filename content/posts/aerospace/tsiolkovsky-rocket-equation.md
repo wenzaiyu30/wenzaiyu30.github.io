@@ -5,6 +5,9 @@ description: "理解火箭为什么需要多级：从动量守恒推导火箭理
 tags: ["推进", "火箭", "齐奥尔科夫斯基", "航天基础", "入门"]
 categories: ["aerospace"]
 series: ["航空航天基础"]
+cover:
+  image: "/images/covers/rocket-launch.jpg"
+  alt: "Rocket Lab PREFIRE-1 火箭发射(公有领域,NASA)"
 showToc: true
 showBreadCrumbs: true
 ---

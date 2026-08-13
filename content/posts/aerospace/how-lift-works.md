@@ -1,10 +1,14 @@
 ---
 title: "升力从哪里来：一篇写给大众的系统梳理"
 date: 2025-08-12
+weight: 1                                             # 置顶:列表页排在最前
 description: "拆解流行误解，从启动涡、环量守恒到库塔条件，系统梳理飞机升力的真实物理机制"
 tags: ["空气动力学", "升力", "伯努利", "环量", "库塔条件", "科普"]
 categories: ["aerospace"]
 series: ["航空航天基础"]
+cover:
+  image: "/images/covers/lift-windtunnel.jpg"
+  alt: "NASA Ames 40x80 英尺风洞中的三角翼试验模型(公有领域,NASA)"
 showToc: true
 showBreadCrumbs: true
 ---

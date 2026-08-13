@@ -24,6 +24,18 @@ showBreadCrumbs: true
 
 ---
 
+## ⏳ 学习轨迹
+
+<div class="timeline">
+  <div class="tl-row"><span class="tl-year">2025</span><div class="tl-body">进入 985 高校就读（航空宇航科学与技术 / 力学方向）；搭建本网站</div></div>
+  <div class="tl-row"><span class="tl-year">2024–25</span><div class="tl-body">独立完成「鹿门长跑社」微信小程序：需求分析 → 架构 → 开发 → 文档交付</div></div>
+  <div class="tl-row"><span class="tl-year">2022–25</span><div class="tl-body">高中（理科方向），确立航空航天与力学的兴趣主线</div></div>
+</div>
+
+*（此区块为时间线模板，请按你的真实经历增删条目）*
+
+---
+
 ## 🔬 学术兴趣
 
 - **空气动力学与流体力学** — 对机翼升力原理、激波、边界层等方向感兴趣

@@ -5,6 +5,9 @@ description: "从伯努利方程出发，理解飞机机翼为什么能产生升
 tags: ["流体力学", "空气动力学", "伯努利方程", "升力", "入门"]
 categories: ["aerospace"]
 series: ["航空航天基础"]
+cover:
+  image: "/images/covers/bernoulli-wing.jpg"
+  alt: "NASA Ames 风洞中的后掠翼与襟翼模型(公有领域,NASA)"
 showToc: true
 showBreadCrumbs: true
 ---

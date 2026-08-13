@@ -1,0 +1,18 @@
+{{/* AOS 滚动淡入 — 只作用于文章卡片(.post-entry),首页 Profile 保持安静
+     降级策略: CDN 加载失败则不添加任何 data-aos 属性,内容始终可见 */}}
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+(function () {
+  if (typeof AOS === 'undefined') return;
+  document.querySelectorAll('.post-entry').forEach(function (el, i) {
+    el.setAttribute('data-aos', 'fade-up');
+    el.setAttribute('data-aos-delay', String(Math.min(i * 60, 300)));
+  });
+  AOS.init({
+    duration: 500,
+    easing: 'ease-out',
+    offset: 40,
+    once: true
+  });
+})();
+</script>
